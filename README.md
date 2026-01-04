@@ -18,6 +18,10 @@ A lightweight, high-performance embedded shell system designed for resource-cons
 
 ## Requirements
 
+### Terminal Tool
+- Tested and developed with Xshell serial terminal
+- Other serial tools may have compatibility issues (escape sequences, key mappings, etc.)
+
 ### Compiler Support
 - ARM Compiler 5/6 (Keil MDK)
 - IAR EWARM
